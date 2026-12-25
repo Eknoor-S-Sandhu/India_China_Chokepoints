@@ -13,7 +13,7 @@ HEGEMON = "CHN"
 # Third countries used for the rerouting/leakage check (ISO3). Edit freely.
 REROUTERS = ["HKG", "VNM", "ARE", "SGP", "MYS", "THA"]
 
-YEARS = list(range(2015, 2025))  # check the last year is complete in your BACI release
+YEARS = list(range(2015, 2024))  # check the last year is complete in your BACI release
 BASE_YEAR = 2019
 POLICY_YEAR = 2020               # PLI announcement; adjust once the concordance is final
 
