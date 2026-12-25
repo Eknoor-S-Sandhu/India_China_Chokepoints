@@ -1,12 +1,20 @@
-# Pilot decision rule (fill in and commit BEFORE running on real data)
+# Pilot decision rule (fixed before any real-data run)
 
-Suggested starting thresholds. Change them now, not after you see the plots.
+Date fixed: [the day you commit]
+BACI version: 202601. HS revision: HS12. Last year used: 2023 (2024 is robustness only).
+Pre-period: 2015-2019. Policy year: 2020. Evaluation window: 2021-2023. Base year: 2019.
+Minimum effect of interest: 3 percentage points (pp) of the value-weighted China share.
 
-- GO if (i) a treated group's China share diverges from "neither" after the policy year by more than year-to-year noise
-  (state your number: ____ percentage points of the value-weighted share, or ____ SD of the pre-period annual change),
-  AND (ii) 2015-2019 pre-period coefficients in the event study are small and show no trend,
-  AND (iii) each treated group has at least ____ HS6 products (suggested 100-150).
-- REFRAME if total imports move but origin composition does not.
-- NO-GO if there is no divergence and the pre-trends fail, or a treated group is tiny.
+Let $s_{gt}$ be the value-weighted China share of India's imports for group $g$ in year $t$.
+Define $D_t = s_{\text{treated},t} - s_{\text{neither},t}$, with $\bar D_{\text{pre}}$ its 2015-2019 mean
+and $\hat\sigma$ the standard deviation of $\Delta D_t$ over 2015-2019.
 
-Date fixed: ____   Policy year used: ____   HS revision: ____   Last BACI year used: ____
+**GO** if all hold, for the PLI-linked group or the QCO group:
+1. $|D_t - \bar D_{\text{pre}}| > 2\hat\sigma$ in at least two of the three years 2021-2023, with the same sign.
+2. Every 2015-2018 event-study coefficient (unweighted product-level China share) is below 1.5 pp in absolute value, with no monotone trend.
+3. At least 100 HS6 products in the treated group have positive imports in 2019.
+
+**Power clause:** if $\hat\sigma > 1.5$ pp, then $2\hat\sigma$ exceeds the minimum effect of interest. Classify the pilot as INCONCLUSIVE, not GO.
+
+**REFRAME** if total imports diverge but the China share does not.
+**NO-GO** if there is no divergence and the pre-trends fail, or a treated group has fewer than 100 products.

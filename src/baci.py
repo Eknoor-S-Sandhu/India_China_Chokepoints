@@ -27,7 +27,7 @@ def load_codes(baci_dir) -> dict:
         print("WARNING: country_codes file not found; using FALLBACK_CODES (verify them).")
         return dict(FALLBACK_CODES)
     df = pd.read_csv(hits[0])
-    iso3 = [c for c in df.columns if "iso_3" in c.lower()][0]
+    iso3 = [c for c in df.columns if "iso3" in c.lower().replace("_", "")][0]
     return dict(zip(df[iso3], df["country_code"]))
 
 
