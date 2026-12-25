@@ -1,6 +1,6 @@
 # Pilot decision rule (fixed before any real-data run)
 
-Date fixed: [the day you commit]
+Date fixed: 2026-12-24
 BACI version: 202601. HS revision: HS12. Last year used: 2023 (2024 is robustness only).
 Pre-period: 2015-2019. Policy year: 2020. Evaluation window: 2021-2023. Base year: 2019.
 Minimum effect of interest: 3 percentage points (pp) of the value-weighted China share.
